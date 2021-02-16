@@ -9,4 +9,6 @@ Tengo 23 años de edad. Soy estudiante de la Pontificia Universidad Javeriana, a
 
 ¡Hola! Soy Daniel tengo 21 años, curso octavo semestre de ingeniería de sistemas con énfasis en Sistemas de Información. Estoy acostumbrado a manejar grupos de trabajo pequeños, pero siempre estoy dispuesto a aceptar cualquier reto. Me apasiona el desarrollo de Software, la música (tengo capacidades en producción, mezcla y mástering), la lectura (mi escritor favorito es Hermann Hesse), cuidar de mis plantas, aprender idiomas y meditar.
 
+## Juan Sebastián Angarita
+Mi nombre es Juan Sebastián Angarita Torres, tengo 21 años, me encuentro en octavo semestre de ingeniería de sistemas y espero completar los énfasis en Construcción de software e Inteligencia artificial. A nivel de ingeniería me gusta programar apps móviles o web, aprender nuevas tecnologías y todo lo relacionado con las matemáticas y sus aplicaciones. En mi vida personal, por el lado de la música me gusta el rock (en especial rock en español), reggae y metal. Por otro lado a nivel de películas, mi director favorito es Akira Kurosawa. Otros hobbies que tengo son la lectura, el patinaje, estudiar filosofía, jugar videojuegos con amigos y dormir.
  

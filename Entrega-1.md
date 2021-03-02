@@ -4,7 +4,7 @@
 3. [Diagrama de Clases](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Diagrama%20de%20Clases.png)
 4. Mockups de GUI
     1. [Signup-1](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-1.png) y [Signup-2](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-2.png)
-    2. [Login](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-2.png)
+    2. [Login](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Login.png)
     3. [Home Alarma OFF](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Home%20Alarma%20OFF.png)
     4. [Home Alarma ON](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Home%20Alarma%20ON.png)
     5. [Home Alarma ON Popup Desactivar](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Home%20Alarma%20ON%20popup%20desactivar.png)

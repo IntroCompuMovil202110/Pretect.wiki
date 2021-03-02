@@ -1,5 +1,5 @@
 ## Entrega 1
-1. [Presentacion de propuesta](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Pretect%20Entrega%20I.pdf)
+1. [Presentacion de propuesta con Canvas](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Pretect%20Entrega%20I.pdf)
 2. [Casos de Uso](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Casos%20de%20Uso.jpeg)
 3. [Diagrama de Clases](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Diagrama%20de%20Clases.png)
 4. Mockups de GUI

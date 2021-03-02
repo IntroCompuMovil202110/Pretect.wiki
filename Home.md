@@ -1,7 +1,5 @@
 # Pretect
 ---
-ds
----
 # Perfil de los integrantes
 
 ### Juan Sebastián Angarita

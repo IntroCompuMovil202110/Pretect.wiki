@@ -10,7 +10,7 @@ Mi nombre es Juan Sebastián Angarita Torres, tengo 21 años, me encuentro en no
 Tengo 23 años de edad. Soy estudiante de la Pontificia Universidad Javeriana, actualmente cursando octavo semestre de ingeniería de sistemas y séptimo semestre de música. En ingeniería me interesa principalmente realizar el énfasis de sistemas inteligentes, mientras que en música me encuentro en el énfasis de interpretación. Soy una persona que se interesa en adquirir nuevos conocimientos y habilidades. A futuro me interesaría trabajar en entornos de investigación y desarrollo.
 
 ### Jorge Rodrigo Salgado Tello
-Mi nombre es Jorge Salgado, tengo 25 años, soy estudiante de noveno semestre de de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Hago énfasis en Redes y Sistemas distribuidos. Estudio ingeniería en sistemas ya que anteriormente obtuve un Grado de Asociado en Communication y Publicidad, carrera que me pareció demasiado teórica y con pocas aplicaciones practicas. En mi tiempo libre, fuera de mi area de estudio,  hago mis deberes en la casa, juego videojuegos y juegos de mesa, leer libros de fantasia y dibujar.  
+Mi nombre es Jorge Salgado, tengo 25 años, soy estudiante de noveno semestre de de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Hago énfasis en Redes y Sistemas distribuidos. Estudio ingeniería en sistemas ya que anteriormente obtuve un Grado de Asociado en Communication y Publicidad. En mi tiempo libre, fuera de mi area de estudio,  hago mis deberes en la casa, juego videojuegos y juegos de mesa, leer libros de fantasia y dibujar.  
 
 ### Daniel Esteban Tibaquira
 ![](https://avatars0.githubusercontent.com/u/39937982?s=400&u=375c8262e2d561309cbd5d1fab2de1b35dcbe238&v=4)

@@ -7,9 +7,15 @@
 4. Mockups de GUI
 > a. [Signup-1](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-1.png) y [Signup-2](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-2.png)
 > b. [Login](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-2.png)
-
-***
-
+> c. [Home Alarma OFF](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Home%20Alarma%20OFF.png)
+> d. [Home Alarma ON](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Home%20Alarma%20ON.png)
+> e. [Home Alarma ON Popup Desactivar](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Home%20Alarma%20ON%20popup%20desactivar.png)
+> f. [Home Alarma On Popup Mensaje](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Home%20Alarma%20ON%20popup%20mensaje.png)
+> g. [Perfil-1](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Perfil-1.png) y [Perfil-2](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Perfil-2.png)
+> h. [Agregar Usuario](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Agregar%20usuarios.png)
+> i. [Mapa](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Mapas.png)
+> j. [Mensajes](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Mensajes.png)
+> k. [Chat](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Chat.png)
 5. Implementación de Mockups usando Layouts de Android
 ---
 ## Perfil de los integrantes

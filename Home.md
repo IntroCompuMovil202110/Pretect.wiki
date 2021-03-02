@@ -1,4 +1,4 @@
-# Pretect
+# Contenido
 ---
 ## Indice
 1. [Perfil de los Integrantes](https://github.com/IntroCompuMovil202110/Pretect/wiki/Perfil-de-los-integrantes)

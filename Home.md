@@ -5,8 +5,11 @@
 2. Diagrama de Casos de Uso
 3. [Diagrama de Clases](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Diagrama%20de%20Clases.png)
 4. Mockups de GUI
-> 1. [Signup-1](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-1.png) y [Signup-2](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-2.png)
-> 2. 
+> a. [Signup-1](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-1.png) y [Signup-2](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-2.png)
+> b. [Login](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-2.png)
+
+***
+
 5. Implementación de Mockups usando Layouts de Android
 ---
 ## Perfil de los integrantes
@@ -25,3 +28,4 @@ Mi nombre es Jorge Salgado, tengo 25 años, soy estudiante de noveno semestre de
 ![](https://avatars0.githubusercontent.com/u/39937982?s=400&u=375c8262e2d561309cbd5d1fab2de1b35dcbe238&v=4)
 
 ¡Hola! Soy Daniel tengo 21 años, curso noveno semestre de ingeniería de sistemas con énfasis en Sistemas de Información. Estoy acostumbrado a manejar grupos de trabajo pequeños, pero siempre estoy dispuesto a aceptar cualquier reto. Me apasiona el desarrollo de Software, la música (tengo capacidades en producción, mezcla y mástering), la lectura (mi escritor favorito es Hermann Hesse), cuidar de mis plantas, aprender idiomas y meditar.
+***

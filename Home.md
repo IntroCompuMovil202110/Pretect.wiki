@@ -5,7 +5,8 @@
 2. Diagrama de Casos de Uso
 3. [Diagrama de Clases](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Diagrama%20de%20Clases.png)
 4. Mockups de GUI
- 1. [Signup-1](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-1.png) y [Signup-2](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-2.png)
+> 1. [Signup-1](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-1.png) y [Signup-2](https://github.com/IntroCompuMovil202110/Pretect/blob/main/Documentaci%C3%B3n/Mockups/Signup-2.png)
+> 2. 
 5. Implementación de Mockups usando Layouts de Android
 ---
 ## Perfil de los integrantes

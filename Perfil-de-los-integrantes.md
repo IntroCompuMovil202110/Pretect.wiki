@@ -2,7 +2,7 @@
 ## Perfil de los integrantes
 
 ### Juan Sebastián Angarita
-![](https://www.facebook.com/photo?fbid=2168928359850255&set=a.100892289987216)
+![](https://scontent.fbog3-1.fna.fbcdn.net/v/t1.0-9/60724613_2168928363183588_3705916615867498496_o.jpg?_nc_cat=109&ccb=3&_nc_sid=09cbfe&_nc_eui2=AeEYbu2jEouBQ0unAuZ0z736fFjyzX-jMRN8WPLNf6MxE_7HnXqVSmRfueu5gPtqjUb5R6oCUfm1yXLUELoY2KmB&_nc_ohc=VQM40sqGjKAAX_ZbJ8E&_nc_ht=scontent.fbog3-1.fna&oh=942fc662ad3417c939b746a710430902&oe=60624676)
 Mi nombre es Juan Sebastián Angarita Torres, tengo 21 años, me encuentro en noveno semestre de ingeniería de sistemas y espero completar los énfasis en Construcción de software e Inteligencia artificial. A nivel de ingeniería me gusta programar apps móviles o web, aprender nuevas tecnologías y todo lo relacionado con las matemáticas y sus aplicaciones. En mi vida personal, por el lado de la música me gusta el rock (en especial rock en español), reggae y metal. Por otro lado a nivel de películas, mi director favorito es Akira Kurosawa. Otros hobbies que tengo son la lectura, el patinaje, estudiar filosofía, jugar videojuegos con amigos y dormir.
 
 ### Daniel Hernández García

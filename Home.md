@@ -6,6 +6,7 @@ ds
 
 ### Juan Sebastián Angarita
 Mi nombre es Juan Sebastián Angarita Torres, tengo 21 años, me encuentro en noveno semestre de ingeniería de sistemas y espero completar los énfasis en Construcción de software e Inteligencia artificial. A nivel de ingeniería me gusta programar apps móviles o web, aprender nuevas tecnologías y todo lo relacionado con las matemáticas y sus aplicaciones. En mi vida personal, por el lado de la música me gusta el rock (en especial rock en español), reggae y metal. Por otro lado a nivel de películas, mi director favorito es Akira Kurosawa. Otros hobbies que tengo son la lectura, el patinaje, estudiar filosofía, jugar videojuegos con amigos y dormir.
+
 ---
 ### Daniel Hernández García
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/PDs7VWq/Whats-App-Image-2020-08-20-at-6-56-48-AM-2.jpg" alt="Whats-App-Image-2020-08-20-at-6-56-48-AM-2" border="0"  width="200"></a><br></br>

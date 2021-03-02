@@ -1,4 +1,4 @@
-Welcome to the Pretect wiki!
+---
 # Perfil de los integrantes del equipo
 
 

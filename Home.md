@@ -14,4 +14,5 @@ Mi nombre es Jorge Salgado, tengo 25 años, soy estudiante de noveno semestre de
 
 ### Daniel Esteban Tibaquira
 ![](https://avatars0.githubusercontent.com/u/39937982?s=400&u=375c8262e2d561309cbd5d1fab2de1b35dcbe238&v=4)
+
 ¡Hola! Soy Daniel tengo 21 años, curso noveno semestre de ingeniería de sistemas con énfasis en Sistemas de Información. Estoy acostumbrado a manejar grupos de trabajo pequeños, pero siempre estoy dispuesto a aceptar cualquier reto. Me apasiona el desarrollo de Software, la música (tengo capacidades en producción, mezcla y mástering), la lectura (mi escritor favorito es Hermann Hesse), cuidar de mis plantas, aprender idiomas y meditar.
